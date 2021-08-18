@@ -1,4 +1,4 @@
-Grupo criado para a disciplina de Projeto de Software.
+_Bem vindo à TGIF!_
 
 
 ***
