@@ -4,7 +4,7 @@ _Grupo voltado para o trabalho da matéria "Projeto de Software"_
 ***
 ## Quem Somos 
 
-A TGIF surge com a proposta de mediar negociações entre pessoas físicas e/ou jurídicas.
+A "Thank God It's Friday" surge com a proposta de mediar negociações entre pessoas físicas e/ou jurídicas.
 
 A empresa trata-se de um e-commerce que oferece soluções para que pessoas e empresas possam comprar, vender, pagar e anunciar produtos por meio da internet, tendo seu envio totalmente seguro e garantido por nós dentro de território nacional.
 
