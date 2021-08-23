@@ -22,8 +22,8 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ***
 
 ## Atividades de negócio
-* Empresa: Logística, Vendedores.
-* Vendedores: Loja, Produtos e negociações.
+* Empresa (TGIF): Logística, Lojas.
+* Loja: Vendedores, Produtos e negociações.
 * Transportadoras Privadas: Recebimento e envio de produtos.
 * Cliente: Compra, recebimento de produtos e negociações. 
 
