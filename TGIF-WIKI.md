@@ -30,7 +30,7 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ***
 ## Fluxograma
 
-![](https://imgur.com/U4bizMG)
+![](https://i.imgur.com/U4bizMG.png)
 
 ***
 
