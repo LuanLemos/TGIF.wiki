@@ -28,6 +28,11 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 * Cliente: Compra, recebimento de produtos e negociações. 
 
 ***
+## Fluxograma
+
+![](https://imgur.com/U4bizMG)
+
+***
 
 ## Descrição dos Sócio-fundadores:
 
