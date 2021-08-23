@@ -22,8 +22,8 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ***
 
 ## Atividades de negócio
-* Empresa: Logística, Loja, Vendedores.
-* Vendedores: Produto, negociações.
+* Empresa: Logística, Vendedores.
+* Vendedores: Loja, Produto, negociações.
 * Transportadoras Privadas: Recebimento e envio de produtos.
 * Cliente: Compra e recebimento de produtos. 
 
