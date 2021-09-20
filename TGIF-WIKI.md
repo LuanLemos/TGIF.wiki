@@ -33,7 +33,11 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ![](https://i.imgur.com/U4bizMG.png)
 
 ***
+## Diagrama Casos de Uso
 
+![](https://i.imgur.com/DKRjQQo.png)
+
+***
 ## Descrição dos Sócio-fundadores:
 
 ### Luan Lemos
