@@ -38,21 +38,6 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ![](https://i.imgur.com/DKRjQQo.png)
 
 ***
-## Descrição dos Sócio-fundadores:
-
-### Luan Lemos
-* Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
-* Fluente na lingua inglesa e interessado em diversas culturas;
-* Apreciador da Tecnologia & Role Playing Games.
-
-***
-
-
-### Jones Czinczel
-* Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
-* Interesse em "Front end", "Back end" e desenvolvimento de aplicativos para Smartphone;
-* Apreciador da Tecnologia & Cultura Japonesa de desenhos.
-
 
 
 
