@@ -31,4 +31,9 @@
 # Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
-| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos uiashgiusahguhaua 3. O sistema exibe a tela inicial de acordo com os interesses do cliente nos ultimos meses |
+| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos 
+|                                                           | 3. O sistema exibe a tela inicial de acordo com os interesses do cliente nos ultimos meses|
+| 4. Cliente pesquisa e seleciona o que quer comprar        | 5. O sistema valida a solicitação e adiciona os produtos ao carrinho|
+|                                                           | 6. O sistema reserva o produto, valida e armazena os dados do pedido.|
+|                                                           | 7. O sistema solicita informações para entrega do produto (CEP, complemento, etc)|
+| 8. O cliente insere as informações solicitadas            | 9.  
