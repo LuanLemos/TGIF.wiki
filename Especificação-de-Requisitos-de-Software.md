@@ -31,4 +31,4 @@
 # Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
-| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos 3. O sistema exibe a tela inicial de acordo com os interesses do cliente nos ultimos meses |
+| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos uiashgiusahguhaua 3. O sistema exibe a tela inicial de acordo com os interesses do cliente nos ultimos meses |
