@@ -14,3 +14,8 @@
 |   RN6   |  A TGIF é apenas uma intermediadora no processo.|
 |   RN6   |
 |   RN6   |
+|   RN6   |
+|   RN6   |
+|   RN6   |
+|   RN6   |
+|   RN6   |
