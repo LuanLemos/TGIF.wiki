@@ -1,23 +1,34 @@
 # Regras de Negócio
 | Número  |  Regra de Negócio  |
 | ------- | ------------------ |
-|   RN1   |  Pedidos só serão enviados para transporte após o pagamento realizado pelo cliente da loja X e a validação no sistema da empresa TGIF. |
+|   RN1   |  A transportadora é responsável pela entrega e confirmação do pedido no sistema da TGIF. |
 |   RN2   |  Pedidos com pagamento não validado ou em caso de falta no estoque serão cancelados e avisado ao cliente. |
 |   RN3   |  Dados do pedido do cliente serão compartilhados com a loja que foi realizado o pedido, e a transportadora para entrega do produto. |
-|   RN4   |  A transportadora é responsável pela entrega e confirmação do pedido no sistema da TGIF. |
+|   RN4   |  Pedidos só serão enviados para transporte após o pagamento realizado pelo cliente da loja X e a validação no sistema da empresa TGIF. |
 |   RN5   |  A loja que foi realizada a compra do produto, fica responsável pela separação do pedido e entrega para a transportadora.|
 |   RN6   |  A TGIF é apenas uma intermediadora no processo.|
+|   RN7   |  O Cliente necessita cadastrar uma conta no sistema da TGIF.|
 
-# Casos de Uso: Cliente Realiza Pedido
+# Casos de Realiza Pedido - Visão Cliente
 | X | Y |
 | ------- | ------------------ |
 |   Identificador   | UC001 |
-|   Nome   | Solicita Afiliação
-|   Atores   |
-|   Sumário   |
-|   Complexidade   |
-|   Regras de Negócio   |
-|   Pré-condições   |
-|   Pós-condições   |
-|   Pontos de Inclusão   |
-|   Pontosp|
+|   Nome   | Realiza o Pedido |
+|   Atores   | Cliente (principal) | 
+|   Sumário   | Permitir ao cliente realizar pedidos no sistema TGIF. |
+|   Complexidade   | Alta |
+|   Regras de Negócio   | RN2, RN4 & RN7 |
+|   Pré-condições   | Possuir uma conta na TGIF |
+|   Pós-condições   | Cadastrar um cartão e realizar um pedido; feedbacks ao cliente durante o processo |
+|   Pontos de Inclusão   | Não há |
+|   Pontos de Extensão  | Não há |
+
+# Histórico de Revisão
+| Data | Versão | Descrição | Autor |
+| ---- | ------ | --------- | ----- |
+| 26/09/2021 | 1.0 | Especificação do Cenário | Luan Lemos |
+
+# Fluxo Principal
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- | 
+| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos 3. O sistema exibe a tela inicial de acordo com os interesses do cliente nos ultimos meses |
