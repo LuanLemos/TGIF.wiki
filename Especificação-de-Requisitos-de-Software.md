@@ -11,11 +11,13 @@
 # Casos de Uso: Cliente Realiza Pedido
 | X | Y |
 | ------- | ------------------ |
-|   RN6   |  A TGIF é apenas uma intermediadora no processo.|
-|   RN6   |
-|   RN6   |
-|   RN6   |
-|   RN6   |
-|   RN6   |
-|   RN6   |
-|   RN6   |
+|   Identificador   | UC001 |
+|   Nome   | Solicita Afiliação
+|   Atores   |
+|   Sumário   |
+|   Complexidade   |
+|   Regras de Negócio   |
+|   Pré-condições   |
+|   Pós-condições   |
+|   Pontos de Inclusão   |
+|   Pontosp|
