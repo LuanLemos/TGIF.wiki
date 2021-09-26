@@ -7,3 +7,6 @@
 |   RN4   |  A transportadora é responsável pela entrega e confirmação do pedido no sistema da TGIF. |
 |   RN5   |  A loja que foi realizada a compra do produto, fica responsável pela separação do pedido e entrega para a transportadora.|
 |   RN6   |  A TGIF é apenas uma intermediadora no processo.|
+
+# Casos de Uso: Cliente Realiza Pedido
+
