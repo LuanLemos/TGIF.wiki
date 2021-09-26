@@ -46,7 +46,7 @@
 | 18. Cliente realiza o pagamento e seleciona se deseja salvar informações                          | 19. O Sistema da TGIF valida o pagamento |
 |                                                           | 20. Ocorre o envio do estado do pedido para o cliente
 
-#Fluxos Alternativos
+# Fluxos Alternativos
 ### Etapa 2 - Senha Inválida
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
