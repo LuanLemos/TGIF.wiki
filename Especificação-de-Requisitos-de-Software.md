@@ -47,8 +47,7 @@
 |                                                           | 20. Ocorre o envio do estado do pedido para o cliente
 
 #Fluxos Alternativos
-
-## Etapa 2 - Senha Inválida
+### Etapa 2 - Senha Inválida
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
 |               | 2. Informa ao usuário que a senha está incorreta |
@@ -58,7 +57,7 @@
 |               | 8. O sistema solicita então que o cliente coloque seus novos dados para se logar 
 |               | 9. Caso validado, o processo continua para a etapa 3 em diante.
 
-## Etapa 2 - Dados não encontrados
+### Etapa 2 - Dados não encontrados
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
 |               | 2. Informa ao usuário que os dados não estão cadastrados no sistema |
