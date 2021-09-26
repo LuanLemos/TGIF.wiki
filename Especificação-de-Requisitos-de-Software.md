@@ -31,7 +31,7 @@
 # Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
-| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos 
+| 1. Cliente informa seus dados para prosseguir com o login | 2. Sistema verifica se os dados estão corretos |
 |                                                           | 3. O sistema exibe a tela inicial de acordo com os interesses do cliente nos ultimos meses|
 | 4. Cliente pesquisa e seleciona o que quer comprar        | 5. O sistema valida a solicitação e adiciona os produtos ao carrinho|
 |                                                           | 6. O sistema reserva o produto, valida e armazena os dados do pedido.|
@@ -45,3 +45,23 @@
 |                                                           | 17. Sistema solicita a inserção dos dados para pagamento do pedido e pergunta se deseja salvar informações para futuras transações |
 | 18. Cliente realiza o pagamento e seleciona se deseja salvar informações                          | 19. O Sistema da TGIF valida o pagamento |
 |                                                           | 20. Ocorre o envio do estado do pedido para o cliente
+
+#Fluxos Alternativos
+
+## Etapa 2 - Senha Inválida
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- | 
+|               | 2. Informa ao usuário que a senha está incorreta |
+|               | 3. Exibe a opção para redefinir a senha |
+| 4. Ocorre a seleção da opção | 5. Sistema envia uma mensagem para o email do cliente cadastrado com um link para trocar a senha.
+| 6. O cliente acessa o link que lhe foi disponibilizado e insere nova senha | 7. Ocorre validação da senha para ela não ser igual à uma senha inserida anteriormente|
+|               | 8. O sistema solicita então que o cliente coloque seus novos dados para se logar 
+|               | 9. Caso validado, o processo continua para a etapa 3 em diante.
+
+## Etapa 2 - Dados não encontrados
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- | 
+|               | 2. Informa ao usuário que os dados não estão cadastrados no sistema |
+|               | 3. Sugere ao cliente se direcionar para a página de cadastro, para enfim registrar seus dados no sistema |
+| 4. Preenche os dados necessários de cadastro | 5. Valida e armazena os novos dados |
+|               | 6. Continua para os próximos passos... |
