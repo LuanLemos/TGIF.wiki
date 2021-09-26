@@ -54,8 +54,8 @@
 |               | 3. Exibe a opção para redefinir a senha |
 | 4. Ocorre a seleção da opção | 5. Sistema envia uma mensagem para o email do cliente cadastrado com um link para trocar a senha.
 | 6. O cliente acessa o link que lhe foi disponibilizado e insere nova senha | 7. Ocorre validação da senha para ela não ser igual à uma senha inserida anteriormente|
-|               | 8. O sistema solicita então que o cliente coloque seus novos dados para se logar 
-|               | 9. Caso validado, o processo continua para a etapa 3 em diante.
+|               | 8. O sistema solicita então que o cliente coloque seus novos dados para se logar |
+|               | 9. Caso validado, o processo continua para a etapa 3 em diante.|
 
 ### Etapa 2 - Dados não encontrados
 | Ações do Ator | Ações do Sistema |
@@ -63,4 +63,19 @@
 |               | 2. Informa ao usuário que os dados não estão cadastrados no sistema |
 |               | 3. Sugere ao cliente se direcionar para a página de cadastro, para enfim registrar seus dados no sistema |
 | 4. Preenche os dados necessários de cadastro | 5. Valida e armazena os novos dados |
-|               | 6. Continua para os próximos passos... |
+|               | 6. O processo continua para a etapa 3 em diante... |
+
+### Etapa 9 - Informação de entrega não válidada
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- | 
+|               | 9. Informa ao cliente que o CEP ou complementos inseridos não podem ser validados |
+|               | 10. Solicita ao cliente para que insira o CEP ou complementos novamente |
+|               | 11. O processo continua para a etapa 10 em diante |
+
+### Etapa 19 - Pagamento não validado
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- |
+|               | 19. O sistema informa que os dados inseridos para pagamento não foram validados |
+|               | 20. Liberação dos produtos que antes estavam reservados para o cliente |
+|               | 21. Envio de uma mensagem ao cliente, informando que seu pedido foi cancelado e para tentar realizar a compra novamente |         
+                    
