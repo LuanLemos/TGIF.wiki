@@ -9,4 +9,8 @@
 |   RN6   |  A TGIF é apenas uma intermediadora no processo.|
 
 # Casos de Uso: Cliente Realiza Pedido
-
+| X | Y |
+| ------- | ------------------ |
+|   RN6   |  A TGIF é apenas uma intermediadora no processo.|
+|   RN6   |
+|   RN6   |
