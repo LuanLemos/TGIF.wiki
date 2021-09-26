@@ -36,4 +36,12 @@
 | 4. Cliente pesquisa e seleciona o que quer comprar        | 5. O sistema valida a solicitação e adiciona os produtos ao carrinho|
 |                                                           | 6. O sistema reserva o produto, valida e armazena os dados do pedido.|
 |                                                           | 7. O sistema solicita informações para entrega do produto (CEP, complemento, etc)|
-| 8. O cliente insere as informações solicitadas            | 9.  
+| 8. O cliente insere as informações solicitadas            | 9. Validação e exibição das informações de endereço |
+|                                                           | 10. Calculo do frete e opções de envio|
+|                                                           | 11. O sistema retorna as opções para o cliente|
+| 12. O Cliente seleciona uma das opções disponíveis        | 13. O sistema valida a seleção e gera dados do envio |
+|                                                           | 14. Exibição das opções de pagamento |
+| 15. Seleção da opção de pagamento por parte do cliente    | 16. Sistema valida a opção |
+|                                                           | 17. Sistema solicita a inserção dos dados para pagamento do pedido e pergunta se deseja salvar informações para futuras transações |
+| 18. Cliente realiza o pagamento e seleciona se deseja salvar informações                          | 19. O Sistema da TGIF valida o pagamento |
+|                                                           | 20. Ocorre o envio do estado do pedido para o cliente
