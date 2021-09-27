@@ -42,38 +42,38 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 # Dicionário do Fluxo de Casos de Uso
 
 ## Atores do Projeto
-* Cliente:
+* **Cliente**:
 Realiza o cadastro na TGIF, pesquisa na plataforma o produto que deseja, seleciona a loja que tem o produto desejado, seleciona o metodo de entrega por meio dessa loja, coloca suas informações para entrega, realiza o pagamento do produto, recebe o status e processo do seu pedido, recebe o produto que comprou.
 
-* TGIF:
+* **TGIF**:
 Age como um mediador entre transações e relações Cliente-Loja-Transportadora. Recebe informações do Cliente & Lojas, acompanha e retorna dados dos pedidos, calcula o frente a partir das transportadoras disponíveis em cada loja, valida os pagamentos feito pelos clientes, envia status dos pedidos para os clientes e para as lojas, confirma a entrega dos pedidos e por fim, recebe o feedback dos participantes (clientes, lojas, transportadoras).
 
-* Loja:
+* **Loja**:
 Atualiza a disponibilidade dos produtos em estoque, atende clientes necessitados, recebe dados de pedidos... Caso tudo esteja de acordo, a loja escolhida pelo cliente, irá embalar o produto e entregar nas mãos da transportadora escolhida pelo cliente, em seguida contatando a nossa empresa TGIF para que possamos continuar o atendimento ao cliente.
 
-* Transportadora:
+* **Transportadora**:
 Recebe os dados do pedido realizado pelo cliente e confirmados pela loja e a TGIF, realiza o envio do produto, retorna o status do pedido (caso tenha sido entregue ou não, e o porque)
 
 ## Casos de Uso
-* Realiza Pedido:
+* **Realiza Pedido**:
 Através da pesquisa do cliente e sua vontade, ele escolhe o que deseja comprar, a opção de envio (frete) e realiza o pedido (efetua pagamento)
 
-* Valida o Pedido:
+* **Valida o Pedido**:
 A TGIF irá agir como mediador e validar o pagamento do Cliente, assim então retornando o status da ordem tanto para o cliente como para a loja
 
-* Checa a logística e estoque:
+* **Checa a logística e estoque**:
 A TGIF irá checar o estoque do produto, informação disponibilizada pela loja que diz ter aquele pedido realizado pelo cliente, assim então dando continuidade ao processo.
 
-* Solicita o Transporte:
+* **Solicita o Transporte**:
 A TGIF irá checar se a solicitação de transporte realizada pelo cliente é valida, e realmente está disponível naquela loja, em caso positivo, irá fornecer os dados do pedido para a loja e a transportadora. 
 
-* Embala o produto para Transporte:
+* **Embala o produto para Transporte**:
 A loja fica responsável por embalar o produto e garantir de que chegue nas melhores condições na casa do cliente. Caso ocorram problemas, o cliente terá o direito de entrar com uma reclamação.
 
-* Envia o Produto:
+* **Envia o Produto**:
 A transportadora recebe o pedido em seu ponto de coleta, ou até mesmo diretamente no transporte (caminhão, carro), e começa o processo para envio do produto ao cliente, agora em responsabilidade da TGIF e Transportadora.
 
-* Retorna que foi entregue:
+* **Retorna que foi entregue**:
 A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou não), para que então a nossa empresa possa contatar tanto a loja como o cliente sobre o status do pedido e situação de entrega (cliente estava presente ou não, por exemplo).
 
 
