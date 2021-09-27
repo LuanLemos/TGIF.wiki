@@ -9,6 +9,11 @@
 |   RN6   |  A TGIF é apenas uma intermediadora no processo.|
 |   RN7   |  O Cliente necessita cadastrar uma conta no sistema da TGIF.|
 
+# Histórico de Revisão
+| Data | Versão | Descrição | Autor |
+| ---- | ------ | --------- | ----- |
+| 26/09/2021 | 1.0 | Especificação do Cenário | Luan Lemos |
+
 # Casos de Realiza Pedido - Visão Cliente
 | X | Y |
 | ------- | ------------------ |
@@ -22,11 +27,6 @@
 |   Pós-condições   | Cadastrar um cartão e realizar um pedido; feedbacks ao cliente durante o processo |
 |   Pontos de Inclusão   | Não há |
 |   Pontos de Extensão  | Não há |
-
-# Histórico de Revisão
-| Data | Versão | Descrição | Autor |
-| ---- | ------ | --------- | ----- |
-| 26/09/2021 | 1.0 | Especificação do Cenário | Luan Lemos |
 
 # Fluxo Principal
 | Ações do Ator | Ações do Sistema |
@@ -79,6 +79,11 @@
 |               | 20. Liberação dos produtos que antes estavam reservados para o cliente |
 |               | 21. Envio de uma mensagem ao cliente, informando que seu pedido foi cancelado e para tentar realizar a compra novamente |         
                     
+# Histórico de Revisão
+| Data | Versão | Descrição | Autor |
+| ---- | ------ | --------- | ----- |
+| 26/09/2021 | 1.0 | Especificação do Cenário | Jones Czinczel |
+
 # Casos de Solicita Transporte - Visão TGIF - Transportadora
 | X | Y |
 | ------- | ------------------ |
@@ -93,7 +98,11 @@
 |   Pontos de Inclusão   | Não há |
 |   Pontos de Extensão  | Não há |
 
-# Histórico de Revisão
-| Data | Versão | Descrição | Autor |
-| ---- | ------ | --------- | ----- |
-| 26/09/2021 | 1.0 | Especificação do Cenário | Jones Czinczel |
+# Fluxo Principal
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- | 
+| 1. TGIF recebe os dados do pedido              | 
+|               |
+|               |
+|               |
+|               |
