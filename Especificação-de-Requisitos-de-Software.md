@@ -1,7 +1,7 @@
 # Regras de Negócio
 | Número  |  Regra de Negócio  |
 | ------- | ------------------ |
-|   RN1   |  A transportadora é responsável pela entrega e confirmação do pedido no sistema da TGIF. |
+|   RN1   |  A transportadora é responsável pela entrega, e confirmação do pedido no sistema da TGIF. |
 |   RN2   |  Pedidos com pagamento não validado ou em caso de falta no estoque serão cancelados e avisado ao cliente. |
 |   RN3   |  Dados do pedido do cliente serão compartilhados com a loja que foi realizado o pedido, e a transportadora para entrega do produto. |
 |   RN4   |  Pedidos só serão enviados para transporte após o pagamento realizado pelo cliente da loja X e a validação no sistema da empresa TGIF. |
@@ -79,3 +79,21 @@
 |               | 20. Liberação dos produtos que antes estavam reservados para o cliente |
 |               | 21. Envio de uma mensagem ao cliente, informando que seu pedido foi cancelado e para tentar realizar a compra novamente |         
                     
+# Casos de Solicita Transporte - Visão TGIF - Transportadora
+| X | Y |
+| ------- | ------------------ |
+|   Identificador   | UC002 |
+|   Nome   | Solicita Transporte |
+|   Atores   | TGIF (principal) & Transportadora (secundário) | 
+|   Sumário   | Início do processo de entrega por parte da LOJA e da Transportadora. |
+|   Complexidade   | Alta |
+|   Regras de Negócio   | RN1, RN3 & RN5 |
+|   Pré-condições   | Pagamento validado |
+|   Pós-condições   | Disponibilidade de Estoque & Entrega pela Transportadora |
+|   Pontos de Inclusão   | Não há |
+|   Pontos de Extensão  | Não há |
+
+# Histórico de Revisão
+| Data | Versão | Descrição | Autor |
+| ---- | ------ | --------- | ----- |
+| 26/09/2021 | 1.0 | Especificação do Cenário | Jones Czinczel |
