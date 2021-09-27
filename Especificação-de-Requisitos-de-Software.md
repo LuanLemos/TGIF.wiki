@@ -107,13 +107,29 @@
 | 5. Entra em contato com a loja para verificar estoque              | 6. Solicita confirmação de disponibilidade do estoque 
 | 7. A TGIF recebe o feedback sobre o estoque da loja              | 8. Atualiza os dados do estoque
 |               | 9. Solicita a separação do produto
-| 10. A TGIF entra em contato com a transportadora terceirizada, escolhida pelo cliente              | 11. Solicita a coleta do pedido
+| 10. A TGIF entra em contato com a transportadora terceirizada para checar disponibilidade, escolhida pelo cliente              | 11. Solicita a coleta do pedido
 |               | 12. Tem o retorno da transportadora sobre o processo de entrega do pedido.
 | 13. Confirma a entrega               | 14. O cliente recebe o feedback de que o pedido foi entregue.
 
 # Fluxos Alternativos
-### Etapa 5 - Fora de Estoque
+### Etapa 6 - Fora de Estoque
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- |
-| 5. A loja avisa sobre o produto estar fora de estoque              | 6. O Sistema cancela o pedido do cliente                  |
-|               | 7. A TGIF entra em contato com o cliente e o avisa sobre o problema com estoque                 |
+| 6. A loja avisa sobre o produto estar fora de estoque              | 7. O Sistema cancela o pedido do cliente                  |
+|               | 8. A TGIF entra em contato com o cliente e o avisa sobre o problema com estoque                 |
+|               | 9. O cliente pode tentar realizar a compra em outra loja na TGIF... |               
+
+### Etapa 10 - Problemas por parte da Transportadora Terceirizada
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- |
+|               | 10. Entra em contato com o cliente e avisa que a transportadora escolhida está impossibilitada de realizar o serviço
+|               | 11. Envia ao cliente outras opções de transporte
+|               | 12. Cliente aciona outra transportadora
+| 13. TGIF entra em contato com a outra Transportadora               | 14. Caso aprovado, solicita coleta do pedido.|               
+
+### Etapa 12 - Ausência do cliente ao entregar o pedido
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- |
+|               | 12. Entra em contato com o cliente e comunica que o produto não pode ser entregue devido sua ausência|               
+| 13. A TGIF entra em contato com a transportadora sobre a nova data de entrega do pedido               | 14. A transportadora confirma a nova data de entrega com o sistema              
+|               | 15. Um informe chega ao cliente sobre a nova previsão de entrega |
