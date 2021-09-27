@@ -101,8 +101,19 @@
 # Fluxo Principal
 | Ações do Ator | Ações do Sistema |
 | ------------- | ---------------- | 
-| 1. TGIF recebe os dados do pedido              | 
-|               |
-|               |
-|               |
-|               |
+| 1. TGIF recebe os dados do pedido              | 2. Confirma o pagamento dos produtos, solicita o transporte
+|               | 3. Compartilha dados do pedido com a loja e a transportadora 
+|               | 4. Valida o método de transporte escolhido.
+| 5. Entra em contato com a loja para verificar estoque              | 6. Solicita confirmação de disponibilidade do estoque 
+| 7. A TGIF recebe o feedback sobre o estoque da loja              | 8. Atualiza os dados do estoque
+|               | 9. Solicita a separação do produto
+| 10. A TGIF entra em contato com a transportadora terceirizada, escolhida pelo cliente              | 11. Solicita a coleta do pedido
+|               | 12. Tem o retorno da transportadora sobre o processo de entrega do pedido.
+| 13. Confirma a entrega               | 14. O cliente recebe o feedback de que o pedido foi entregue.
+
+# Fluxos Alternativos
+### Etapa 5 - Fora de Estoque
+| Ações do Ator | Ações do Sistema |
+| ------------- | ---------------- |
+| 5. A loja avisa sobre o produto estar fora de estoque              | 6. O Sistema cancela o pedido do cliente                  |
+|               | 7. A TGIF entra em contato com o cliente e o avisa sobre o problema com estoque                 |
