@@ -86,6 +86,9 @@
 |               | 19. O sistema informa que os dados inseridos para pagamento não foram validados |
 |               | 20. Liberação dos produtos que antes estavam reservados para o cliente |
 |               | 21. Envio de uma mensagem ao cliente, informando que seu pedido foi cancelado e para tentar realizar a compra novamente |         
+
+
+***
                     
 # Histórico de Revisão
 | Data | Versão | Descrição | Autor |
