@@ -1,3 +1,11 @@
+# Diagrama Casos de Uso
+
+![](https://i.imgur.com/DKRjQQo.png)
+
+
+***
+
+
 # Regras de Negócio
 | Número  |  Regra de Negócio  |
 | ------- | ------------------ |
