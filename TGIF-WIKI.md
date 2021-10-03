@@ -30,7 +30,7 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ***
 ## Fluxograma de atividades
 
-![](https://i.imgur.com/bXHdFKO.png)
+![](https://i.imgur.com/pG7WbdA.png)
 
 ***
 ## Diagrama Casos de Uso
