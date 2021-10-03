@@ -39,6 +39,10 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 
 ***
 
+## Diagrama de Classes de Domínio
+
+***
+
 # Dicionário do Fluxo de Casos de Uso
 
 ## Atores do Projeto
