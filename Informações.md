@@ -38,11 +38,6 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ![](https://i.imgur.com/DKRjQQo.png)
 
 ***
-
-## Diagrama de Classes de Domínio
-
-***
-
 # Dicionário do Fluxo de Casos de Uso
 
 ## Atores do Projeto
@@ -79,6 +74,11 @@ A transportadora recebe o pedido em seu ponto de coleta, ou até mesmo diretamen
 
 * **Retorna que foi entregue**:
 A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou não), para que então a nossa empresa possa contatar tanto a loja como o cliente sobre o status do pedido e situação de entrega (cliente estava presente ou não, por exemplo).
+
+***
+
+## Diagrama de Classes de Domínio
+
 
 
 
