@@ -81,35 +81,35 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 ![](https://i.imgur.com/Fq8t8dh.png)
 # Dicionário de Dados
 
-* **Cliente**:
-1. Atributos:
-2. Funções:
+* **Cliente**
+1. Atributos: Usuário, E-mail, CPF & Senha.
+2. Funções: O cliente realiza o pedido
 
-* **Loja**:
-1. Atributos:
-2. Funções:
+* **Loja**
+1. Atributos: Nome, CNPJ da loja, Categoria dos Produtos & E-mail.
+2. Funções: Realizar o atendimento ao cliente caso necessário, estocar os produtos e vende-los.
 
-* **Pedido**:
-1. Atributos:
-2. Funções:
+* **Pedido**
+1. Atributos: Frete do pedido, Preço, Produto que contém no pedido, Desconto caso tenha e o Código do pedido.
+2. Funções: Contém os produtos, através desta etapa é solicitado o pagamente que é realizado pelo cliente e em seguida entregue a transportadora.
 
-* **Transação**:
-1. Atributos:
-2. Funções:
-3. Generalizações:
+* **Transação**
+1. Atributos: Valor, Opções de pagamento, Parcelas (caso escolhido cartão ou PIX).
+2. Funções: Solicitada após o pedido, para dar prosseguimento a transportadora.
+3. Generalizações: Cartão, Boleto & Pix.
 
-* **Transportadora**:
-1. Atributos:
-2. Funções:
-3. Generalizações: 
+* **Transportadora**
+1. Atributos: Pagamento & Entrega.
+2. Funções: Entregar os pedidos e realizar o feedback ao sistema.
+3. Generalizações: Outras Transportadoras Privadas, Rappi, Uber, Correio.
 
-* **Produto**:
-1. Atributos:
-2. Funções:
+* **Produto**
+1. Atributos: Preço & Quantidade.
+2. Funções: É requisitado quando ocorre um pedido específico; fica armazenado no estoque enquanto a loja não realiza a venda.
 
-* **Estoque**:
-1. Atributos:
-2. Funções:
+* **Estoque**
+1. Atributos: S/ Atributos.
+2. Funções: Armazenar produtos.
 
 
 
