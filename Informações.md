@@ -90,8 +90,8 @@ Atributos:
 Funções:
 
 * **Pedido**:
-Atributos:
-Funções:
+> Atributos:
+> Funções:
 
 * **Transação**:
 Atributos:
