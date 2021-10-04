@@ -33,12 +33,12 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ![](https://i.imgur.com/pG7WbdA.png)
 
 ***
-## Diagrama Casos de Uso
+# Diagrama Casos de Uso
 
 ![](https://i.imgur.com/DKRjQQo.png)
 
 ***
-# Dicionário do Fluxo de Casos de Uso
+## Dicionário do Fluxo de Casos de Uso
 
 ## Atores do Projeto
 * **Cliente**:
@@ -77,10 +77,10 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 
 ***
 
-## Diagrama de Classes de Domínio
+# Diagrama de Classes de Domínio
 ![](https://i.imgur.com/Fq8t8dh.png)
-# Dicionário de Dados
 
+## Dicionário de Dados
 * **Cliente**
 1. Atributos: Usuário, E-mail, CPF & Senha.
 2. Funções: O cliente realiza o pedido
