@@ -82,36 +82,34 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 # Dicionário de Dados
 
 * **Cliente**:
-
-Atributos:
-
-Funções:
+1. Atributos:
+2. Funções:
 
 * **Loja**:
-Atributos:
-Funções:
+1. Atributos:
+2. Funções:
 
 * **Pedido**:
-Atributos:
-Funções:
+1. Atributos:
+2. Funções:
 
 * **Transação**:
-Atributos:
-Funções:
-Generalizações:
+1. Atributos:
+2. Funções:
+3. Generalizações:
 
 * **Transportadora**:
-Atributos:
-Funções:
-Generalizações: 
+1. Atributos:
+2. Funções:
+3. Generalizações: 
 
 * **Produto**:
-Atributos:
-Funções:
+1. Atributos:
+2. Funções:
 
 * **Estoque**:
-Atributos:
-Funções:
+1. Atributos:
+2. Funções:
 
 
 
