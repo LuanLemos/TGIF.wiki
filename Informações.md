@@ -111,7 +111,14 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 1. Atributos: S/ Atributos.
 2. Funções: Armazenar produtos.
 
+***
 
+# Diagrama de Sequência Inicial
+
+## Diagrama de Sequência: Ator & Sistema
+
+
+## Casos de Uso: Realiza Pedido
 
 
 
