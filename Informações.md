@@ -40,7 +40,7 @@ Nossa empresa contará com a colaboração de empresas privadas de transporte pa
 ***
 ## Dicionário do Fluxo de Casos de Uso
 
-## Atores do Projeto
+### Atores do Projeto
 * **Cliente**:
 Realiza o cadastro na TGIF, pesquisa na plataforma o produto que deseja, seleciona a loja que tem o produto desejado, seleciona o metodo de entrega por meio dessa loja, coloca suas informações para entrega, realiza o pagamento do produto, recebe o status e processo do seu pedido, recebe o produto que comprou.
 
