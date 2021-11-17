@@ -117,9 +117,10 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 
 ## Diagrama de Sequência: Ator & Sistema
 
-
 ## Casos de Uso: Realiza Pedido
+> Elaborado por: Luan Lemos
 
+> Elaborado por: Jones Czinczel
 
 
 
