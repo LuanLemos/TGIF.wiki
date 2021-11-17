@@ -78,7 +78,7 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 ***
 
 # Diagrama de Classes de Domínio
-![](https://i.imgur.com/Fq8t8dh.png)
+![](https://i.imgur.com/vAj5pTr.png)
 
 ## Dicionário de Dados
 * **Cliente**
