@@ -116,6 +116,7 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 # Diagrama de Sequência Inicial
 
 ## Diagrama de Sequência: Ator & Sistema
+![](https://i.imgur.com/RnSHSbt.png)
 
 ## Casos de Uso
 ### Elaborado por: Luan Lemos
