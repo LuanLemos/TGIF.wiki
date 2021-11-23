@@ -120,10 +120,8 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 ![](https://i.imgur.com/RnSHSbt.png)
 
 ## Casos de Uso
-![](https://i.imgur.com/98ewuBR.png)
-
 ![](https://i.imgur.com/gLy7PiX.png)
 ### Elaborado por: Jones Czinczel
-![](https://i.imgur.com/oKAnjRB.png)
+![](https://i.imgur.com/5qtiDNr.png)
 
 
