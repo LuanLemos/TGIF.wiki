@@ -114,14 +114,15 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 ***
 
 # Diagrama de Sequência Inicial
+## Casos de Uso
 
 ## Diagrama de Sequência: Realiza Pedido
 ### Elaborado por: Luan Lemos
 ![](https://i.imgur.com/RnSHSbt.png)
 
-## Casos de Uso
-### Elaborado por: Luan Lemos
 ![](https://i.imgur.com/5qtiDNr.png)
+
+## Diagrama de Sequência: Solicita Transporte
 ### Elaborado por: Jones Czinczel
 ![](https://i.imgur.com/5HFugu8.png)
 
