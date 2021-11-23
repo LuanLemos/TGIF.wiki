@@ -126,4 +126,5 @@ A transportadora retorna para a TGIF que o produto foi entregue com sucesso (ou 
 ### Elaborado por: Jones Czinczel
 ![](https://i.imgur.com/5HFugu8.png)
 
+![](https://i.imgur.com/jXtXB8y.png)
 
